@@ -21,18 +21,44 @@
 
 ## Seçilmiş çalışmalarım
 
-| Proje | Analitik odak |
+**LAB** etiketli çalışmalar sentetik senaryolar kullanan, testleri ve teknik belgeleri açık mühendislik laboratuvarlarıdır; canlı ürün değildir. Hepsini [laboratuvarlar sayfasında](https://olcayto-akbudak.github.io/projeler.html) inceleyebilirsiniz.
+
+### e-Fatura ve e-Dönüşüm
+
+| Proje | Ne yapıyor? |
 | --- | --- |
-| [e-Fatura doğrulama kapsamı](https://github.com/olcayto-akbudak/efatura-dogrulama-kapsami) | [XML doğrulama vaka notu](https://olcayto-akbudak.github.io/notlar/efatura-xml-dogrulama.html) · 57 hata senaryosu |
-| [Satın alma–ödeme süreç madenciliği](https://github.com/olcayto-akbudak/p2p-surec-madenciligi) | [P2P vaka notu](https://olcayto-akbudak.github.io/notlar/p2p-surec-madenciligi.html) · bekleme ve kontrol istisnaları |
-| [Bulut Test Otomasyonu](https://github.com/olcayto-akbudak/bulut-test-otomasyonu) | Test süreçleri ve otomasyon |
-| [E-Ticaret Abonelik Churn Analizi](https://github.com/olcayto-akbudak/ecommerce-subscription-churn-sql) | SQL ile müşteri kaybı analizi |
-| [Amazon SQL Reporting](https://github.com/olcayto-akbudak/amazon-sql-reporting) | Satış verisi ve SQL raporlama |
-| [Retail Sales SQL Analysis](https://github.com/olcayto-akbudak/retail-sales-sql-analysis) | Perakende satış analizi |
-| [Data Cleaning Pipeline](https://github.com/olcayto-akbudak/data-cleaning-pipeline-pandas) | Pandas ile veri temizleme |
-| [Feature Engineering Fundamentals](https://github.com/olcayto-akbudak/feature-engineering-fundamentals) | Özellik mühendisliği çalışmaları |
-| [AI-Assisted Fraud Detection System](https://github.com/olcayto-akbudak/AI-Assisted-Fraud-Detection-System) | Dolandırıcılık tespiti ve analitik |
-| [Akıllı Finansal Analiz Tahmin Sistemi](https://github.com/olcayto-akbudak/Akilli-Finansal-Analiz-Tahmin-Sistemi) | Finansal veri analizi |
+| [UBL XML iş kuralı motoru](https://github.com/olcayto-akbudak/ubl-business-rule-engine) · **LAB** | XML okunabilir olsa bile miktar, para birimi, vergi ve toplam tutarsızlıklarını saptar |
+| [e-Fatura doğrulama kapsamı](https://github.com/olcayto-akbudak/efatura-dogrulama-kapsami) | GİB doğrulama kurallarının kapsamını 57 hata senaryosuyla inceler · [Vaka notu](https://olcayto-akbudak.github.io/notlar/efatura-xml-dogrulama.html) |
+| [Fatura gönderiminde toparlanma](https://github.com/olcayto-akbudak/invoice-outbox-recovery) · **LAB** | Gönderim sırasında sistem çökerse aynı faturanın ikinci kez oluşmasını önlemeyi ele alır · [İlgili not](https://olcayto-akbudak.github.io/notlar/efatura-timeout-tekrar-gonderim.html) |
+| [Fatura olay kaydı ve replay](https://github.com/olcayto-akbudak/invoice-event-replay) · **LAB** | HMAC zinciri ve durum makinesiyle olay geçmişindeki değişiklikleri ve geçersiz geçişleri saptar |
+
+### ERP, süreç ve finans
+
+| Proje | Ne yapıyor? |
+| --- | --- |
+| [Satın alma–ödeme süreç madenciliği](https://github.com/olcayto-akbudak/p2p-surec-madenciligi) | SAP olay günlüğünde bekleme sürelerini ve kontrol istisnalarını inceler · [Vaka notu](https://olcayto-akbudak.github.io/notlar/p2p-surec-madenciligi.html) |
+| [Ödeme ve fatura mutabakatı](https://github.com/olcayto-akbudak/payment-ledger-reconciliation) · **LAB** | Kısmi ödeme, çoklu referans, ücret ve iadeleri kuruş bazında izler |
+| [Süreç uygunluk analizi](https://github.com/olcayto-akbudak/process-conformance-miner) · **LAB** | Petri net token replay ile zorunlu adımların atlanıp atlanmadığını ölçer |
+| [Çok kademeli stok ve kapasite](https://github.com/olcayto-akbudak/multi-echelon-inventory) · **LAB** | Talebi sınırlı merkez kapasitesi, teslim süresi ve yoldaki stokla birlikte değerlendirir |
+
+### Entegrasyon ve veri mühendisliği
+
+| Proje | Ne yapıyor? |
+| --- | --- |
+| [CDC ve SCD2 veri ambarı](https://github.com/olcayto-akbudak/cdc-scd2-warehouse) · **LAB** | Geç veya sırasız gelen olaylardan doğru tarihsel görünümü oluşturur |
+| [API sözleşmesi analizi](https://github.com/olcayto-akbudak/api-contract-evolution) · **LAB** | API değişikliğinin mevcut istemcileri bozup bozmayacağını önceden değerlendirir |
+| [Retry fırtınası simülatörü](https://github.com/olcayto-akbudak/retry-storm-simulator) · **LAB** | Kesinti sırasında yeniden deneme politikalarının kapasite ve gecikmeye etkisini karşılaştırır |
+
+### Veri analizi ve SQL
+
+| Proje | Ne yapıyor? |
+| --- | --- |
+| [Zamansal churn risk modeli](https://github.com/olcayto-akbudak/temporal-churn-risk) · **LAB** | Gelecekteki etiketlerin eğitim verisine sızmasını önleyerek müşteri riskini skorlar |
+| [E-ticaret abonelik churn analizi](https://github.com/olcayto-akbudak/ecommerce-subscription-churn-sql) | SQL ile müşteri kaybı, MRR kaybı ve cohort analizi |
+| [Perakende satış analizi](https://github.com/olcayto-akbudak/retail-sales-sql-analysis) | SQL Server ile satış performansı ve müşteri davranışı analizi |
+| [Amazon satış raporları](https://github.com/olcayto-akbudak/amazon-sql-reporting) | Satış, kategori ve müşteri davranışı için SQL raporları |
+| [Veri temizleme hattı](https://github.com/olcayto-akbudak/data-cleaning-pipeline-pandas) | Pandas ile eksik değer, aykırı değer ve iş kuralı kontrolleri |
+| [TCMB temel veriler analizi](https://github.com/olcayto-akbudak/tcmb-temel-veriler-analizi-2020-2025) | 2020–2025 aylık ekonomik göstergelerinin Python ile incelenmesi |
 
 **[Tüm herkese açık projelerimi görüntüle →](https://github.com/olcayto-akbudak?tab=repositories)**
 
