@@ -10,6 +10,12 @@
 
 > Bir iş ihtiyacını anlamak, sistem davranışına çevirmek, veriyle doğrulamak ve uygulanabilir bir çözüm önermek: çalışma yaklaşımım bu dört adım üzerine kurulu.
 
+## Öne çıkan proje
+
+**[Operasyonel Risk Platformu (ORP)](https://github.com/olcayto-akbudak/operasyon-risk-platformu)** · Açık kaynak SaaS prototipi. Lojistikte sevkiyat gecikmesini ve üretimde makine arızasını tahmin eder. Tedarikte stok tükenmesi riskini ve müdahale senaryolarını dijital ikizde simüle eder.
+
+[Kaynak kod ve kurulum](https://github.com/olcayto-akbudak/operasyon-risk-platformu#h%C4%B1zl%C4%B1-ba%C5%9Flang%C4%B1%C3%A7-windows-powershell) · [SaaS iş modeli](https://github.com/olcayto-akbudak/operasyon-risk-platformu/blob/main/docs/SAAS_IS_MODELI.md)
+
 ## Odak alanlarım
 
 | Alan | Çalıştığım konular |
